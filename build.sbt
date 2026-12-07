@@ -2,7 +2,7 @@ import scoverage.ScoverageKeys
 import uk.gov.hmrc.DefaultBuildSettings
 
 val scala2_13 = "2.13.18"
-val scala3    = "3.3.6"
+val scala3    = "3.3.9"
 
 ThisBuild / majorVersion := 13
 ThisBuild / isPublicArtefact := true
