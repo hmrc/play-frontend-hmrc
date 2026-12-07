@@ -2,9 +2,9 @@ import sbt._
 
 object LibDependencies {
   val govukFrontendVersion: String = "6.6.0"
-  val hmrcFrontendVersion: String  = "7.46.0"
+  val hmrcFrontendVersion: String  = "7.50.0"
 
-  val play30Version: String = "3.0.10"
+  val play30Version: String = "3.0.12"
 
   val play30: Seq[ModuleID] = Seq(
     "org.playframework"            %% "play"                 % play30Version,
